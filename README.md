@@ -91,21 +91,30 @@ All captured at 1920 × 1080 from the demo. Select an image to open it at full s
 | | |
 | --- | --- |
 | [![Controls](media/screenshots/16-controls.jpg)](media/screenshots/16-controls.jpg) | [![WebGL 2](media/screenshots/17-webgl2.jpg)](media/screenshots/17-webgl2.jpg) |
-| **Controls.** Pick one of 16 presets, move the time of day, or tune clouds, precipitation and wind one value at a time. | **WebGL 2.** The same rain scene on the WebGL 2 backend. The shaders are written once and translated for it. |
+| **Controls.** Pick one of 16 presets with the mouse or its key, move the time of day, or tune clouds, precipitation and wind one value at a time. | **WebGL 2.** The same rain scene on the WebGL 2 backend. The shaders are written once and translated for it. |
 
 ## Controls
 
 | Input | Action |
 | --- | --- |
 | Drag / scroll | Look around / zoom |
-| W A S D · Q E | Move · down and up |
+| 1–9, 0, A–F | Change the weather (see below) |
+| Arrow keys | Move |
+| Page Up / Page Down | Rise / descend |
 | Shift | Move faster |
-| 1–7 | Switch views |
+| V / Shift + V | Next / previous view |
 | H | Hide or show the controls |
 
 Pick a weather in the bottom bar and it changes within a second. **Lightning** strikes on demand, and **Adjust** opens the detailed settings for quality, graphics and volume. The interface starts in English; **KOR** and **ENG** switch the language.
 
-**Presets:** Clear, Cumulus, Mackerel sky, Mostly cloudy, Overcast, Dawn fog, Drizzle, Rain, Downpour, Thunderstorm, Distant storm, Snow, Blizzard, Hail, Yellow dust, After rain.
+### Weather keys
+
+| Key | Weather | Key | Weather | Key | Weather | Key | Weather |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Clear | 5 | Overcast | 9 | Downpour | C | Blizzard |
+| 2 | Cumulus | 6 | Dawn fog | 0 | Thunderstorm | D | Hail |
+| 3 | Mackerel sky | 7 | Drizzle | A | Distant storm | E | Yellow dust |
+| 4 | Mostly cloudy | 8 | Rain | B | Snow | F | After rain |
 
 ### Start with a chosen scene
 
