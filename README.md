@@ -4,7 +4,7 @@ Fog rolls in at dawn. A downpour floods the road, lightning splits the sky, and 
 
 Weather is a photorealistic demo that runs in your browser from a single HTML file. It has 16 kinds of weather, and each one dissolves into the next within a second. The clouds are volumetric, puddles fill in the rain, snow settles, and lightning lights the whole valley. Everything is drawn in real time with WebGPU, or with WebGL 2 where WebGPU is not available. There is no engine or rendering library underneath.
 
-**[Run it in your browser](https://t9t9.github.io/weather/)** · [Watch the 30-second film](https://t9t9.github.io/weather/media/weather.mp4) · [Download the offline version](https://github.com/t9t9/weather/raw/main/index.html) (24 MB) · [Screenshots](#screenshots)
+**[Run it in your browser](https://t9t9.github.io/weather/)** · [Watch the 30-second film](https://t9t9.github.io/weather/media/weather.mp4) · [Screenshots](#screenshots)
 
 Posted on [X](https://x.com/xyzpixels/status/2136030997808582871) and [Threads](https://www.threads.com/@xyz.pixels/post/DhU3VSOktsM)
 
