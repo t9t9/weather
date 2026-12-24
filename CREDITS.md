@@ -1,6 +1,6 @@
 # Credits
 
-These are the assets inside `Weather.html`.
+These are the assets inside `index.html`.
 
 ## Music
 
