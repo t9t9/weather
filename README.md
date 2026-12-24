@@ -2,9 +2,9 @@
 
 Photorealistic weather that runs in your browser from a single HTML file. The clouds are volumetric, puddles fill in the rain, snow settles, and lightning lights the whole valley. Everything is drawn in real time with WebGPU, or with WebGL 2 where WebGPU is not available. There is no engine or rendering library underneath.
 
-**[Download Weather.html](https://github.com/t9t9/weather/raw/main/Weather.html)** (24 MB) · [Watch the 30-second film](media/weather.mp4) · [Screenshots](#screenshots)
+**[Download Weather.html](https://github.com/t9t9/weather/raw/main/Weather.html)** (24 MB) · **[Download the 30-second film](https://github.com/t9t9/weather/raw/main/media/weather.mp4)** (MP4, 23 MB) · [Screenshots](#screenshots)
 
-[![A tour of the weather: clouds, sunset, rain, lightning, snow and a rainbow](media/preview.gif)](media/weather.mp4)
+[![A tour of the weather: clouds, sunset, rain, lightning, snow and a rainbow](media/preview.gif)](https://github.com/t9t9/weather/raw/main/media/weather.mp4)
 
 > **Flashing lights:** the film, the preview above and the thunderstorm, distant storm and hail presets contain lightning flashes.
 
@@ -19,7 +19,7 @@ Weather sound and music are on from the start. If the browser blocks them, they 
 
 ## The film
 
-[`media/weather.mp4`](media/weather.mp4) is 30 seconds long, 1920 × 1080 at 60 fps, with sound. Every scene was rendered by `Weather.html` itself at Ultra quality, frame by frame. The sound was recorded separately from the same sequence and mixed with the music.
+[`media/weather.mp4`](https://github.com/t9t9/weather/raw/main/media/weather.mp4) is 30 seconds long, 1920 × 1080 at 60 fps, with sound. Every scene was rendered by `Weather.html` itself at Ultra quality, frame by frame. The sound was recorded separately from the same sequence and mixed with the music.
 
 | Time | Feature |
 | --- | --- |
