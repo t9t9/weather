@@ -14,14 +14,9 @@ Posted on [X](https://x.com/xyzpixels/status/2136030997808582871) and [Threads](
 
 ## Run it
 
-**Online:** open [t9t9.github.io/weather](https://t9t9.github.io/weather/). It loads about 24 MB before it starts.
+Open [t9t9.github.io/weather](https://t9t9.github.io/weather/). It loads about 24 MB before it starts.
 
-**Offline:**
-
-1. Download [`index.html`](https://github.com/t9t9/weather/raw/main/index.html).
-2. Double-click it.
-
-The downloaded file needs no server, installation or internet connection. The code, terrain, materials, models and music are all inside the file. Use a recent desktop browser with hardware acceleration. It has been tested in Chrome on Windows with an RTX 5090.
+Use a recent desktop browser with hardware acceleration. It has been tested in Chrome on Windows with an RTX 5090.
 
 Weather sound and music are on from the start. Most browsers block sound until you interact with the page, so select **Start** (or press any key) and the music begins right away. If you click while it is loading, the Start screen is skipped.
 
