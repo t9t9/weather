@@ -2,24 +2,28 @@
 
 Photorealistic weather that runs in your browser from a single HTML file. The clouds are volumetric, puddles fill in the rain, snow settles, and lightning lights the whole valley. Everything is drawn in real time with WebGPU, or with WebGL 2 where WebGPU is not available. There is no engine or rendering library underneath.
 
-**[Download Weather.html](https://github.com/t9t9/weather/raw/main/Weather.html)** (24 MB) · **[Download the 30-second film](https://github.com/t9t9/weather/raw/main/media/weather.mp4)** (MP4, 23 MB) · [Screenshots](#screenshots)
+**[Run it in your browser](https://t9t9.github.io/weather/)** · [Watch the 30-second film](https://t9t9.github.io/weather/media/weather.mp4) · [Download Weather.html](https://github.com/t9t9/weather/raw/main/Weather.html) (24 MB) · [Screenshots](#screenshots)
 
-[![A tour of the weather: clouds, sunset, rain, lightning, snow and a rainbow](media/preview.gif)](https://github.com/t9t9/weather/raw/main/media/weather.mp4)
+[![A tour of the weather: clouds, sunset, rain, lightning, snow and a rainbow](media/preview.gif)](https://t9t9.github.io/weather/media/weather.mp4)
 
 > **Flashing lights:** the film, the preview above and the thunderstorm, distant storm and hail presets contain lightning flashes.
 
 ## Run it
 
+**Online:** open [t9t9.github.io/weather](https://t9t9.github.io/weather/). It loads about 24 MB before it starts.
+
+**Offline:**
+
 1. Download [`Weather.html`](https://github.com/t9t9/weather/raw/main/Weather.html).
 2. Double-click it.
 
-It needs no server, installation or internet connection. The code, terrain, materials, models and music are all inside the file. Use a recent desktop browser with hardware acceleration. It has been tested in Chrome on Windows with an RTX 5090.
+The downloaded file needs no server, installation or internet connection. The code, terrain, materials, models and music are all inside the file. Use a recent desktop browser with hardware acceleration. It has been tested in Chrome on Windows with an RTX 5090.
 
 Weather sound and music are on from the start. If the browser blocks them, they begin with your first click or key press.
 
 ## The film
 
-[`media/weather.mp4`](https://github.com/t9t9/weather/raw/main/media/weather.mp4) is 30 seconds long, 1920 × 1080 at 60 fps, with sound. Every scene was rendered by `Weather.html` itself at Ultra quality, frame by frame. The sound was recorded separately from the same sequence and mixed with the music.
+[`media/weather.mp4`](https://t9t9.github.io/weather/media/weather.mp4) is 30 seconds long, 1920 × 1080 at 60 fps, with sound. Every scene was rendered by `Weather.html` itself at Ultra quality, frame by frame. The sound was recorded separately from the same sequence and mixed with the music.
 
 | Time | Feature |
 | --- | --- |
@@ -105,7 +109,7 @@ Pick a weather in the bottom bar and it changes within a second. **Lightning** s
 
 ### Start with a chosen scene
 
-Add options to the end of the address, for example `Weather.html?wx=storm&view=road&hour=17`.
+Add options to the end of the address, for example [`Weather.html?wx=storm&view=road&hour=17`](https://t9t9.github.io/weather/Weather.html?wx=storm&view=road&hour=17).
 
 | Option | Values |
 | --- | --- |
