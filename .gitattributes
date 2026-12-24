@@ -1,0 +1,2 @@
+*.html -text -diff linguist-detectable=false
+*.md text eol=lf
