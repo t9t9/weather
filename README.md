@@ -1,8 +1,12 @@
 # Weather
 
-Photorealistic weather that runs in your browser from a single HTML file. The clouds are volumetric, puddles fill in the rain, snow settles, and lightning lights the whole valley. Everything is drawn in real time with WebGPU, or with WebGL 2 where WebGPU is not available. There is no engine or rendering library underneath.
+Fog rolls in at dawn. A downpour floods the road, lightning splits the sky, and a rainbow follows.
+
+Weather is a photorealistic demo that runs in your browser from a single HTML file. It has 16 kinds of weather, and each one dissolves into the next within a second. The clouds are volumetric, puddles fill in the rain, snow settles, and lightning lights the whole valley. Everything is drawn in real time with WebGPU, or with WebGL 2 where WebGPU is not available. There is no engine or rendering library underneath.
 
 **[Run it in your browser](https://t9t9.github.io/weather/)** · [Watch the 30-second film](https://t9t9.github.io/weather/media/weather.mp4) · [Download the offline version](https://github.com/t9t9/weather/raw/main/index.html) (24 MB) · [Screenshots](#screenshots)
+
+Posted on [X](https://x.com/xyzpixels/status/2136030997808582871) and [Threads](https://www.threads.com/@xyz.pixels/post/DhU3VSOktsM)
 
 [![A tour of the weather: clouds, sunset, rain, lightning, snow and a rainbow](media/preview.gif)](https://t9t9.github.io/weather/media/weather.mp4)
 
@@ -137,3 +141,5 @@ If it runs slowly, lower **Quality** in the Adjust panel.
 Music: ['Permafrost' by Scott Buckley](https://www.scottbuckley.com.au/library/permafrost/), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). www.scottbuckley.com.au
 
 Rain, wind, hail and thunder are synthesized in the browser without recordings. Materials and models are from [Poly Haven](https://polyhaven.com/) (CC0), and the terrain is based on public-domain USGS elevation data. [CREDITS.md](CREDITS.md) lists every asset, along with the open-source projects and papers consulted.
+
+Made with Claude Opus 5.6.
