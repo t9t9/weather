@@ -19,7 +19,7 @@ Photorealistic weather that runs in your browser from a single HTML file. The cl
 
 The downloaded file needs no server, installation or internet connection. The code, terrain, materials, models and music are all inside the file. Use a recent desktop browser with hardware acceleration. It has been tested in Chrome on Windows with an RTX 5090.
 
-Weather sound and music are on from the start. If the browser blocks them, they begin with your first click or key press.
+Weather sound and music are on from the start. Most browsers block sound until you interact with the page, so select **Start** (or press any key) and the music begins right away. If you click while it is loading, the Start screen is skipped.
 
 ## The film
 
