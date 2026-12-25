@@ -16,9 +16,9 @@ Posted on [X](https://x.com/xyzpixels/status/2136030997808582871) and [Threads](
 
 Open [t9t9.github.io/weather](https://t9t9.github.io/weather/). It loads about 24 MB before it starts.
 
-Use a recent desktop browser with hardware acceleration. It has been tested in Chrome on Windows with an RTX 5090.
+Use a recent browser with hardware acceleration, on a computer, phone or tablet. iPhones and iPads need iOS 16.4 or later. It has been tested in Chrome on Windows with an RTX 5090. The phone version has been tested in Chrome's phone emulation, not yet on real devices.
 
-Weather sound and music are on from the start. Most browsers block sound until you interact with the page, so select **Start** (or press any key) and the music begins right away. If you click while it is loading, the Start screen is skipped.
+Weather sound and music are on from the start. Most browsers block sound until you interact with the page, so select **Start** (or press any key, or tap) and the music begins right away. If you click while it is loading, the Start screen is skipped.
 
 ## The film
 
@@ -92,6 +92,13 @@ All captured at 1920 × 1080 from the demo. Select an image to open it at full s
 | [![Controls](media/screenshots/16-controls.jpg)](media/screenshots/16-controls.jpg) | [![WebGL 2](media/screenshots/17-webgl2.jpg)](media/screenshots/17-webgl2.jpg) |
 | **Controls.** Pick one of 16 presets with the mouse or its key, move the time of day, or tune clouds, precipitation and wind one value at a time. | **WebGL 2.** The same rain scene on the WebGL 2 backend. The shaders are written once and translated for it. |
 
+### Phones and tablets
+
+| | |
+| --- | --- |
+| [![Phone, portrait](media/screenshots/18-phone-portrait.jpg)](media/screenshots/18-phone-portrait.jpg) | [![Phone, landscape](media/screenshots/19-phone-landscape.jpg)](media/screenshots/19-phone-landscape.jpg) |
+| **Portrait.** Swipe the bottom bar to pick a weather, walk with the round pad and switch views with the button on the right. The lens widens to suit the tall screen. | **Landscape.** The bottom bar folds into one row to leave more room for the scene. Tap the scene to hide every control. |
+
 ## Controls
 
 | Input | Action |
@@ -105,6 +112,18 @@ All captured at 1920 × 1080 from the demo. Select an image to open it at full s
 | H | Hide or show the controls |
 
 Pick a weather in the bottom bar and it changes within a second. **Lightning** strikes on demand, and **Adjust** opens the detailed settings for quality, graphics and volume. The interface starts in English; **KOR** and **ENG** switch the language.
+
+### On a phone or tablet
+
+| Touch | Action |
+| --- | --- |
+| Drag | Look around |
+| Pinch | Zoom |
+| Round pad | Move |
+| Button at the lower right | Next view |
+| Tap the scene | Hide or show the controls |
+
+Mobile devices start at the lighter **Mobile** quality and 30 fps. If the device falls behind, only the resolution of the scene drops, and it rises again when there is room. The Adjust panel has a 60 fps option and the language buttons. The screen stays on while you watch, and the sound pauses when you switch to another app.
 
 ### Weather keys
 
@@ -124,7 +143,8 @@ Add options to the end of the address, for example [`index.html?wx=storm&view=ro
 | `wx` | `clear` `fair` `mackerel` `broken` `overcast` `fog` `drizzle` `rain` `downpour` `storm` `supercell` `snow` `blizzard` `hail` `dust` `after` |
 | `view` | `road` `barn` `low` `window` `sky` `high` `east` |
 | `hour` | `0` to `24` |
-| `tier` | `low` `medium` `high` `ultra` |
+| `tier` | `mobile` `low` `medium` `high` `ultra` |
+| `fps` | `30` `60` (mobile devices only) |
 | `api` | `webgpu` `webgl2` |
 | `sound` | `0` starts muted |
 | `lang` | `ko` starts in Korean |
